@@ -6,14 +6,14 @@
 
 <!-- TYPING SUBTITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Web+Developer;Client+Websites+%26+Web+Apps;HTML%2FCSS%2FJS+%2B+PHP%2FMySQL+%2B+Python;Built+with+Claude+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Web+Developer;Client+Websites+%26+Web+Apps;HTML%2FCSS%2FJS+%2B+PHP%2FMySQL+%2B+Python;Built+with+Claude+Code" alt="Web Developer · Client Websites &amp; Web Apps · HTML/CSS/JS + PHP/MySQL + Python · Built with Claude Code" />
 </div>
 
 <!-- BADGES -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=abedinm&label=Profile+Views&color=8B5CF6&style=flat" alt="views" />
-  <a href="https://github.com/abedinm?tab=followers"><img src="https://img.shields.io/github/followers/abedinm?label=Followers&style=flat&color=6366F1" alt="followers" /></a>
-  <a href="https://github.com/abedinm?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-80+-EC4899?style=flat" alt="repos" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abedinm&label=Profile+Views&color=8B5CF6&style=flat" alt="Profile views counter" />
+  <a href="https://github.com/abedinm?tab=followers"><img src="https://img.shields.io/github/followers/abedinm?label=Followers&style=flat&color=6366F1" alt="GitHub followers count" /></a>
+  <a href="https://github.com/abedinm?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-80+-EC4899?style=flat" alt="Public repos: 80+" /></a>
 </div>
 
 <br/>
@@ -48,10 +48,10 @@ Keeping the <a href="https://abedinm.github.io/dhaka-utilities-map/">Dhaka Utili
 <div align="center">
 
 **Web**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,sqlite&theme=dark" alt="web stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,sqlite&theme=dark" alt="HTML, CSS, JavaScript, PHP, MySQL, Python, SQLite" />
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
 <img src="https://img.shields.io/badge/Claude%20Code-D4A27F?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 
 Built with on some projects: React · Next.js · FastAPI · C# WinForms
@@ -80,16 +80,16 @@ More work, with screenshots: **[abedinm.github.io](https://abedinm.github.io/)**
 <h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abedinm&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899&currStreakLabel=8B5CF6" alt="streak" width="80%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abedinm&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899&currStreakLabel=8B5CF6" alt="GitHub contribution streak: total contributions, current streak, longest streak" width="80%" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language" />
-  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language" />
+  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Chart: repos per language" />
+  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Chart: commits by language" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time" width="80%" />
+  <img src="https://raw.githubusercontent.com/abedinm/abedinm/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Chart: commits by hour of day" width="80%" />
 </div>
 
 <!-- CONTACT -->
@@ -104,4 +104,4 @@ More work, with screenshots: **[abedinm.github.io](https://abedinm.github.io/)**
 <br/>
 
 <!-- FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=120&section=footer&rev=2" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=120&section=footer&rev=2" width="100%" alt="" />
