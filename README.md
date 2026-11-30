@@ -13,7 +13,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=abedinm&label=Profile+Views&color=8B5CF6&style=flat" alt="views" />
   <a href="https://github.com/abedinm?tab=followers"><img src="https://img.shields.io/github/followers/abedinm?label=Followers&style=flat&color=6366F1" alt="followers" /></a>
-  <a href="https://github.com/abedinm?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-40+-EC4899?style=flat" alt="repos" /></a>
+  <a href="https://github.com/abedinm?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-80+-EC4899?style=flat" alt="repos" /></a>
 </div>
 
 <br/>
